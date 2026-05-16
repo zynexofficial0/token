@@ -1,6 +1,9 @@
 1:"$Sreact.fragment"
-2:I[22016,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],""]
-3:I[97367,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
-4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"page-shell","children":["$","section",null,{"className":"hero-section","children":["$","div",null,{"className":"hero-copy","children":[["$","div",null,{"className":"hero-label","children":"API"}],["$","h1",null,{"children":"API: developer access to normalized metrics"}],["$","p",null,{"children":"The API page explains how to access clean blockchain and financial metrics through a developer-friendly REST endpoint. It includes standardized definitions, endpoint examples, and how the data is sourced from market feeds, chain explorers, and protocol reports."}],["$","ul",null,{"className":"info-list","children":[["$","li",null,{"children":"REST endpoints for on-chain revenue, fees, and token metrics."}],["$","li",null,{"children":"Standardized metric definitions for consistent analysis."}],["$","li",null,{"children":"Sources include blockchain explorers, exchange data, and protocol economics."}],["$","li",null,{"children":"Easy integration for apps, dashboards, and automated reports."}]]}],["$","$L2",null,{"href":"/","className":"secondary-btn","children":"Back to Homepage"}]]}]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"00CRvrsAu-nSBMDaimds3"}
-5:null
+2:I[47257,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"ClientPageRoot"]
+3:I[61131,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/0v3ddo5-0.cjt.js"],"default"]
+6:I[97367,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/0v3ddo5-0.cjt.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"709pI9bfjWDFy7jXRkf46"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

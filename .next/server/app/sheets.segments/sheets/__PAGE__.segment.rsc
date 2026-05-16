@@ -1,6 +1,9 @@
 1:"$Sreact.fragment"
-2:I[22016,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],""]
-3:I[97367,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
-4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"page-shell","children":["$","section",null,{"className":"hero-section","children":["$","div",null,{"className":"hero-copy","children":[["$","div",null,{"className":"hero-label","children":"Sheets"}],["$","h1",null,{"children":"Sheets: live spreadsheet data integration"}],["$","p",null,{"children":"Sheets brings blockchain metrics directly into Excel and Google Sheets using custom formulas and live refresh. The integration pulls data from token analytics, on-chain flows, and market metrics so teams can work in familiar spreadsheet workflows."}],["$","ul",null,{"className":"info-list","children":[["$","li",null,{"children":"Live blockchain metrics in spreadsheet formulas."}],["$","li",null,{"children":"Pre-built functions for revenue, fees, and token health."}],["$","li",null,{"children":"Updates from multiple sources including chain explorers and price feeds."}],["$","li",null,{"children":"Ideal for research, modeling, and investor reporting."}]]}],["$","$L2",null,{"href":"/","className":"secondary-btn","children":"Back to Homepage"}]]}]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"00CRvrsAu-nSBMDaimds3"}
-5:null
+2:I[47257,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"ClientPageRoot"]
+3:I[32697,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/17q_w_0.kqqu4.js"],"default"]
+6:I[97367,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/17q_w_0.kqqu4.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"709pI9bfjWDFy7jXRkf46"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

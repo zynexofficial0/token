@@ -1,3 +1,8 @@
 {
-  "/page": "app/page.js"
+  "/api-info/page": "app/api-info/page.js",
+  "/explorer/page": "app/explorer/page.js",
+  "/mcr-info/page": "app/mcr-info/page.js",
+  "/page": "app/page.js",
+  "/sheets/page": "app/sheets/page.js",
+  "/studio/page": "app/studio/page.js"
 }

@@ -1,6 +1,9 @@
 1:"$Sreact.fragment"
-2:I[22016,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],""]
-3:I[97367,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
-4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"page-shell","children":["$","section",null,{"className":"hero-section","children":["$","div",null,{"className":"hero-copy","children":[["$","div",null,{"className":"hero-label","children":"Studio"}],["$","h1",null,{"children":"Studio: build and share financial workflows"}],["$","p",null,{"children":"Studio is designed for analysts and research teams who need repeatable dashboards and rich reporting across on-chain and market data. The workflow includes structured dashboards, saved views, and data export options from multiple sources."}],["$","ul",null,{"className":"info-list","children":[["$","li",null,{"children":"Custom dashboards and scenario-based research."}],["$","li",null,{"children":"Shared templates for token financial reporting."}],["$","li",null,{"children":"Aggregated insights from chain analytics, exchange flows, and revenue data."}],["$","li",null,{"children":"Export-ready views for presentations and internal distribution."}]]}],["$","$L2",null,{"href":"/","className":"secondary-btn","children":"Back to Homepage"}]]}]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"00CRvrsAu-nSBMDaimds3"}
-5:null
+2:I[47257,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"ClientPageRoot"]
+3:I[15340,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/0_.q2im9r0yj9.js","/_next/static/chunks/0ggylxuth8psy.js"],"default"]
+6:I[97367,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/0_.q2im9r0yj9.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0ggylxuth8psy.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"709pI9bfjWDFy7jXRkf46"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
