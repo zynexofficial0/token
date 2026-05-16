@@ -5,6 +5,9 @@ import '../app/globals.css';
 const Layout: React.FC<PropsWithChildren> = ({ children }) => {
   return (
     <html lang="en">
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+      </head>
       <body>
         <div className="layout">
           <div className="background-rings">

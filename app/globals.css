@@ -1136,3 +1136,28 @@ a:hover {
   from { transform: translate(-50%, -50%) rotate(360deg); }
   to { transform: translate(-50%, -50%) rotate(0deg); }
 }
+
+/* ============================================ */
+/* RESPONSIVE FIXES FOR MOBILE - ADDED AT BOTTOM */
+/* ============================================ */
+
+/* Base responsive settings */
+* {
+  box-sizing: border-box;
+}
+
+/* Mobile responsive styles - Tablets and smaller */
+@media screen and (max-width: 768px) {
+  /* Make layout container responsive */
+  .layout {
+    width: 100%;
+    overflow-x: hidden;
+    padding: 0 10px;
+  }
+  
+  /* Make main content fluid */
+  main {
+    width: 100%;
+    padding: 10px !important;
+    margin: 0 !important;
+  
