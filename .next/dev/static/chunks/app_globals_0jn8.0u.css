@@ -119,6 +119,67 @@ a:hover {
   display: flex;
 }
 
+.nav-right.nav-desktop {
+  display: flex;
+}
+
+.nav-mobile-toggle {
+  color: gold;
+  cursor: pointer;
+  z-index: 11;
+  background: none;
+  border: none;
+  padding: 8px;
+  display: none;
+}
+
+.nav-mobile-menu {
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  z-index: 100;
+  background: #000000f2;
+  border-top: 1px solid #ffd7001f;
+  border-bottom: 1px solid #ffd7001f;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 24px;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+}
+
+.nav-mobile-menu ul {
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.nav-mobile-menu li a {
+  color: #ffd700e0;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: .95rem;
+  text-decoration: none;
+  transition: background .2s;
+  display: block;
+}
+
+.nav-mobile-menu li a:hover {
+  background: #ffd7001a;
+}
+
+.nav-cta-mobile {
+  text-align: center;
+  width: 100%;
+}
+
 .nav-right ul {
   gap: 28px;
   margin: 0;
@@ -1128,6 +1189,239 @@ a:hover {
 
   to {
     transform: translate(-50%, -50%)rotate(0);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .main-nav {
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding: 16px;
+    position: relative;
+  }
+
+  .nav-right.nav-desktop {
+    display: none;
+  }
+
+  .nav-mobile-toggle {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+
+  .nav-mobile-menu {
+    display: flex;
+  }
+
+  .page-shell {
+    padding: 16px 12px 40px;
+  }
+
+  .hero-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 48px 0 32px;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+  }
+
+  .hero-panel {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hero-card {
+    max-width: 100%;
+  }
+
+  .product-grid, .fundamentals-grid, .testimonial-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .product-card, .fundamental-card, .testimonial-card {
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  .feature-section, .data-grid, .analysis-grid, .analysis-visualization {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .crypto-data-shell {
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  .data-connect-section {
+    padding: 24px 0 0;
+  }
+
+  .hero-card-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 20px 0 16px;
+  }
+
+  .hero-card-grid div {
+    padding: 14px;
+  }
+
+  .hero-card-grid strong {
+    font-size: 1.2rem;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .primary-btn, .secondary-btn {
+    width: 100%;
+    padding: 14px 24px;
+  }
+
+  .quick-links {
+    gap: 10px;
+  }
+
+  .quick-links a {
+    padding: 8px 12px;
+    font-size: .75rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .main-nav {
+    padding: 12px;
+  }
+
+  .nav-left {
+    flex: 1;
+  }
+
+  .page-shell {
+    padding: 12px 8px 32px;
+  }
+
+  .hero-section {
+    padding: 32px 0 24px;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(1.6rem, 5vw, 2.2rem);
+    line-height: 1.2;
+  }
+
+  .hero-section p {
+    margin-top: 16px;
+    font-size: .95rem;
+    line-height: 1.6;
+  }
+
+  .product-card, .fundamental-card, .testimonial-card, .crypto-data-shell, .analysis-section {
+    padding: 16px;
+  }
+
+  .hero-card {
+    padding: 20px;
+  }
+
+  .hero-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-card-grid {
+    gap: 10px;
+    margin: 16px 0 12px;
+  }
+
+  .hero-card-grid div {
+    padding: 12px;
+  }
+
+  .hero-card-grid strong {
+    font-size: 1.1rem;
+  }
+
+  .section-heading {
+    margin-bottom: 20px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    line-height: 1.2;
+  }
+
+  .section-heading p {
+    font-size: .9rem;
+    line-height: 1.6;
+  }
+
+  .trusted-logos {
+    gap: 16px;
+  }
+
+  .trusted-logos span {
+    font-size: .85rem;
+  }
+
+  .feature-section {
+    padding: 32px 0 0;
+  }
+
+  .feature-card {
+    padding: 20px;
+  }
+
+  .feature-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .chart-card h4, .analysis-card h4 {
+    font-size: .95rem;
+  }
+
+  .sparkline-chart {
+    min-height: 100px;
+    padding: 10px;
+  }
+
+  .sparkline-svg {
+    height: 100px;
+  }
+
+  .data-card h3 {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .hero-section h1 {
+    font-size: 1.4rem;
+  }
+
+  .page-shell {
+    padding: 10px 6px 24px;
+  }
+
+  .primary-btn, .secondary-btn {
+    padding: 12px 20px;
+    font-size: .9rem;
   }
 }
 

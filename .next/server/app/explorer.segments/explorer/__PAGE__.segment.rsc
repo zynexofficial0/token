@@ -1,6 +1,9 @@
 1:"$Sreact.fragment"
-2:I[22016,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],""]
-3:I[97367,["/_next/static/chunks/13h-0fd.p-1ga.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
-4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"page-shell","children":["$","section",null,{"className":"hero-section","children":["$","div",null,{"className":"hero-copy","children":[["$","div",null,{"className":"hero-label","children":"Explorer"}],["$","h1",null,{"children":"Explorer: deep market research"}],["$","p",null,{"children":"The Explorer page consolidates standardized token metrics, chain health indicators, trading volume, liquidity, and market structure into one reference view. We combine on-chain transaction history, protocol revenue sources, and available market feeds for a complete research foundation."}],["$","ul",null,{"className":"info-list","children":[["$","li",null,{"children":"Live token metrics and market cap comparisons."}],["$","li",null,{"children":"On-chain performance trends from multiple blockchain sources."}],["$","li",null,{"children":"Protocol health indicators and revenue breakdowns."}],["$","li",null,{"children":"Asset-class benchmarking across DeFi, NFTs, and layer-1 networks."}]]}],["$","$L2",null,{"href":"/","className":"secondary-btn","children":"Back to Homepage"}]]}]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"00CRvrsAu-nSBMDaimds3"}
-5:null
+2:I[47257,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"ClientPageRoot"]
+3:I[79805,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/0i_s1wjjcdey~.js","/_next/static/chunks/0p9~ca7zkyn4q.js"],"default"]
+6:I[97367,["/_next/static/chunks/12ynblthxbhn-.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/0i_s1wjjcdey~.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0p9~ca7zkyn4q.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"709pI9bfjWDFy7jXRkf46"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
