@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api-info/page": "app/api-info/page.js",
+  "/data-room/page": "app/data-room/page.js",
+  "/data/page": "app/data/page.js",
+  "/explorer/page": "app/explorer/page.js",
+  "/mcr-info/page": "app/mcr-info/page.js",
+  "/page": "app/page.js",
+  "/sheets/page": "app/sheets/page.js",
+  "/studio/page": "app/studio/page.js"
+}

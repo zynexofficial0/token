@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api-info/page": "/api-info",
+  "/data-room/page": "/data-room",
+  "/data/page": "/data",
+  "/explorer/page": "/explorer",
+  "/mcr-info/page": "/mcr-info",
+  "/page": "/",
+  "/sheets/page": "/sheets",
+  "/studio/page": "/studio"
+}
